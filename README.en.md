@@ -36,7 +36,9 @@ Write to the person who sent you the link.
 
 ## First start
 
-The app opens in Russian. You can choose another language at the bottom of the first screen.
+The app opens in the language of your Windows: Russian, German or English. If your Windows is in
+another language, the app opens in Russian. You can change the language at the bottom of the first
+screen.
 
 The app asks: “With or without an account?”
 
@@ -54,6 +56,8 @@ You can also create an account later, in “Settings”.
 A new version comes by itself: the window “A new version has been released” appears when the app
 starts. Click “Update now”. The budget and settings stay in place. You do not need to download the
 app with the link again.
+
+The number of your version is at the very bottom of the “Settings” page.
 
 ## Remove the app
 

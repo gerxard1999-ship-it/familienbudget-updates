@@ -37,8 +37,9 @@ blockiert worden sein. Schreiben Sie der Person, die Ihnen den Link geschickt ha
 
 ## Erster Start
 
-Die App öffnet sich auf Russisch. Eine andere Sprache können Sie unten auf dem ersten Bildschirm
-wählen.
+Die App öffnet sich in der Sprache Ihres Windows: Russisch, Deutsch oder Englisch. Ist Ihr Windows in
+einer anderen Sprache, öffnet sich die App auf Russisch. Die Sprache können Sie unten auf dem ersten
+Bildschirm ändern.
 
 Die App fragt: „Mit oder ohne Konto?“
 
@@ -57,6 +58,8 @@ Sie können sich auch später in den „Einstellungen“ registrieren.
 Eine neue Version kommt von selbst: Beim Start erscheint das Fenster „Eine neue Version ist
 erschienen“. Klicken Sie auf „Jetzt aktualisieren“. Budget und Einstellungen bleiben erhalten. Sie
 müssen die App nicht noch einmal über den Link herunterladen.
+
+Die Nummer Ihrer Version steht ganz unten auf der Seite „Einstellungen“.
 
 ## App entfernen
 
