@@ -51,6 +51,18 @@ The app asks: “With or without an account?”
 
 You can also create an account later, in “Settings”.
 
+## Claude
+
+You can connect Claude, the assistant made by Anthropic, to the budget and ask it about the budget,
+for example: “How much will we spend in March?” You need a Familienbudget account and a Claude
+account. The app explains step by step how to connect it: “Settings” → “Connected assistants” →
+“Instructions…”.
+
+Claude can also change the budget, but only if you have allowed it: turn on “Allow changes from the
+chat” in the same place. Then write to it, for example: “Add an expense in March: a present, 40
+euros”. It changes the current and future months. You see every change in the app and can undo it
+there.
+
 ## New versions
 
 A new version comes by itself: the window “A new version has been released” appears when the app

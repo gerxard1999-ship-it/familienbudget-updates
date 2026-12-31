@@ -53,6 +53,18 @@ Die App fragt: „Mit oder ohne Konto?“
 
 Sie können sich auch später in den „Einstellungen“ registrieren.
 
+## Claude
+
+Sie können Claude, den Assistenten der Firma Anthropic, mit dem Budget verbinden und ihn nach dem
+Budget fragen, zum Beispiel: „Wie viel geben wir im März aus?“ Sie brauchen ein
+Familienbudget-Konto und ein Claude-Konto. Wie Sie ihn verbinden, steht Schritt für Schritt in der
+App: „Einstellungen“ → „Verbundene Assistenten“ → „Anleitung…“.
+
+Claude kann das Budget auch ändern, aber nur, wenn Sie es zugelassen haben: Schalten Sie an derselben
+Stelle „Änderungen aus dem Chat zulassen“ ein. Dann schreiben Sie ihm zum Beispiel: „Füge im März
+eine Ausgabe hinzu: Geschenk, 40 Euro“. Er ändert den aktuellen Monat und künftige Monate. Jede
+Änderung sehen Sie in der App, und dort können Sie sie rückgängig machen.
+
 ## Neue Versionen
 
 Eine neue Version kommt von selbst: Beim Start erscheint das Fenster „Eine neue Version ist
